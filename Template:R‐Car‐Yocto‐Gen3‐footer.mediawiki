@@ -1,0 +1,13 @@
+<noinclude>
+[[Category:R-Car]]
+[[Category:R-Car Gen3]]
+</noinclude>
+
+== Q&A site ==
+
+https://community.renesas.com/automotive/r-car-h3-m3-cockpit/
+
+== FAQ site==
+
+* https://en-support.renesas.com/knowledgeBase/category/31363 (English page)
+* https://ja-support.renesas.com/knowledgeBase/category/31403 (Japanese page)
